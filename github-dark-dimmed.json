@@ -1,0 +1,23 @@
+{
+    "name": "GitHub Dark Dimmed",
+    "cursorColor": "#539bf5",
+    "selectionBackground": "#1b3a5c",
+    "background": "#22272e",
+    "foreground": "#adbac7",
+    "black": "#545d68",
+    "blue": "#539bf5",
+    "cyan": "#39c5cf",
+    "green": "#57ab5a",
+    "purple": "#b083f0",
+    "red": "#f47067",
+    "white": "#909dab",
+    "yellow": "#c69026",
+    "brightBlack": "#636e7b",
+    "brightBlue": "#6cb6ff",
+    "brightCyan": "#56d4dd",
+    "brightGreen": "#6bc46d",
+    "brightPurple": "#dcbdfb",
+    "brightRed": "#ff938a",
+    "brightWhite": "#cdd9e5",
+    "brightYellow": "#daaa3f"
+}
